@@ -17,8 +17,8 @@ export const writeServerListShell = res => {
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <header class="site-header">
-      <a class="brand" href="./">Streaming SPA</a>
+    <header>
+      <a href="./"><app-brand>Streaming SPA</app-brand></a>
       <nav aria-label="Primary navigation">
         <a href="./">Home</a>
         <a href="about">About</a>
@@ -34,7 +34,7 @@ export const writeServerListShell = res => {
       </section>
     </main>
 
-    <footer class="site-footer">
+    <footer>
       <p>Source: <a href="https://github.com/DannyMoerkerke/streaming-spa">https://github.com/DannyMoerkerke/streaming-spa</a></p>
     </footer>
 
