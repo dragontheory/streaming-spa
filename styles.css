@@ -16,8 +16,8 @@
     --bg-link-hover: Canvas;           /* (Part 2 may add a hover tint) */
     --bg-accent:     AccentColor;      /* accent surface (alt: Highlight) */
     --bg-emphasis:   var(--bg-accent); /* emphasis surface === accent surface */
-    --bg-selected:   rgb(from AccentColor r g b / 10%); /* selected/checked surface = 5% accent */
-    --bg-hover:      rgb(from AccentColor r g b / 10%); /* hover surface = 5% accent */
+    --bg-selected:   rgb(from currentColor r g b / 20%); /* selected/checked surface = 5% accent */
+    --bg-hover:      rgb(from currentColor r g b / 20%); /* hover surface = 5% accent */
     --bg-disabled:   ButtonFace;       /* disabled control surface (alt: Field) */
     --bg-muted:      ButtonFace;       /* muted panel surface */
     --bg-panel:      rgb(from currentColor r g b / 10%); /* region surface (header/main/aside/footer) = 5% of text; Part 2 overrides with % accent */
@@ -82,12 +82,15 @@ nav a {
   padding: 0.45rem 0.75rem;
   border-radius: 6px;
   text-decoration: none;
-  color: #38514b;
+  color: var(--fg-link);
+  /* color: #38514b; */
 }
 
 nav a[aria-current="page"] {
-  color: #ffffff;
-  background: #27564d;
+  color: var(--fg-link-hover);
+  /* color: #ffffff; */
+  background-color: var(--bg-hover);
+  /* background: #27564d; */
 }
 
 main {
@@ -142,7 +145,7 @@ p {
 
 
 
-:any-link {
+/* :any-link {
 color: var(--fg-link);
 }
 
@@ -153,4 +156,4 @@ color: var(--fg-link-hover);
 ::selection {
 background-color: var(--bg-accent);
 color: var(--bg);
-}
+} */
